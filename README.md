@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/kinetic-representations. This repository is kept as a read-only archive.
+
 # When is a vector field on a polytope a mass-action system? A three-level classification
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
